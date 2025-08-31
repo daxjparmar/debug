@@ -1,0 +1,6 @@
+com\example\coastal\model\Alert.class
+com\example\coastal\model\AlertRequest.class
+com\example\coastal\controller\AlertController.class
+com\example\coastal\CoastalApplication.class
+com\example\coastal\service\AlertService.class
+com\example\coastal\repository\AlertRepository.class

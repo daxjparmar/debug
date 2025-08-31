@@ -1,0 +1,12 @@
+body{font-family:Arial,Helvetica,sans-serif;background:#f4f7fb;color:#113;}
+header{background:#006c9c;color:#fff;padding:16px;text-align:center}
+main{display:flex;gap:20px;padding:20px;max-width:1000px;margin:20px auto}
+.form, .alerts{background:#fff;padding:16px;border-radius:8px;box-shadow:0 2px 6px rgba(0,0,0,0.08)}
+.form{flex:1}
+.alerts{flex:1}
+label{display:block;margin:8px 0;font-weight:600}
+input, select{width:100%;padding:8px;margin-top:6px;border:1px solid #ccd;border-radius:4px}
+button{background:#0077b6;color:#fff;padding:10px 14px;border:none;border-radius:6px;cursor:pointer}
+#alertsList{list-style:none;padding:0}
+#alertsList li{background:#fff7f7;border-left:6px solid #d9534f;padding:10px;margin:8px 0;border-radius:4px}
+#status{margin-top:10px}
